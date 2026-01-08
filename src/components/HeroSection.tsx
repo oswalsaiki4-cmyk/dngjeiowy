@@ -27,7 +27,7 @@ export default function HeroSection() {
             </p>
             <div className="flex flex-wrap gap-4 reveal visible stagger-2">
               <a
-                href="/whitepaper.pdf"
+                href={language === 'en' ? '/en.pdf' : '/tr.pdf'}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-accent"

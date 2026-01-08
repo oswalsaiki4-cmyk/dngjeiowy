@@ -86,8 +86,8 @@ export default function Navigation() {
 
   const nav = dictionary.nav;
 
-  // Whitepaper PDF link - opens in new tab
-  const whitepaperUrl = "/whitepaper.pdf";
+  // Whitepaper PDF link - opens in new tab based on language
+  const whitepaperUrl = language === 'en' ? '/en.pdf' : '/tr.pdf';
 
   return (
     <header
